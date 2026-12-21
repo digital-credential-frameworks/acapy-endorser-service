@@ -1,7 +1,7 @@
-"""Automated processing for endorsement transactions and connections in Aries.
+"""Automated processing for endorsement transactions and connections in ACA-Py.
 
 This module provides functionality to automatically manage endorsement
-transactions and connections within an Aries-based endorser service. It allows
+transactions and connections within an ACA-Py-based endorser service. It allows
 for the automatic acceptance, endorsement, or rejection of transactions based
 on configurable criteria, enhancing the efficiency of interactions in a secure
 digital identity environment.

@@ -2,11 +2,12 @@
 
 # ACA-Py Endorser Service
 
-This repository provides an Endorser agent, based on [A Cloud Agent - Python (or Aca-Py)](https://github.com/openwallet-foundation/acapy).
+This repository is part of [Digital Credential Frameworks](https://github.com/digital-credential-frameworks) (DCF), an LF Decentralized Trust project.
+It provides an Endorser agent, based on [A Cloud Agent - Python (or ACA-Py)](https://github.com/digital-credential-frameworks/acapy).
 
-Information about Aca-Py's Endorser support can be found [here](https://github.com/openwallet-foundation/acapy/blob/main/docs/features/Endorser.md).
+Information about Aca-Py's Endorser support can be found [here](https://github.com/digital-credential-frameworks/acapy/blob/main/docs/features/Endorser.md).
 
-The Aca-Py Alice/Faber demo also demonstrates the use of the Endorser feature, as described [here](https://github.com/openwallet-foundation/acapy/blob/main/docs/demo/Endorser.md).
+The ACA-Py Alice/Faber demo also demonstrates the use of the Endorser feature, as described [here](https://github.com/digital-credential-frameworks/acapy/blob/main/docs/demo/Endorser.md).
 
 This repository is a work in progress, see [this document](https://hackmd.io/hWMLdpu7SBuopNag4mTbcg?view) for the ongoing requirements and design.
 
@@ -33,7 +34,7 @@ cd indy-tails-server/docker
 Then, to get the endorser service up and running quickly, open a bash shell and run the following:
 
 ```bash
-git clone https://github.com/openwallet-foundation/acapy-endorser-service.git
+git clone https://github.com/digital-credential-frameworks/acapy-endorser-service.git
 cd acapy-endorser-service/docker
 ./manage build
 ./manage start --logs
@@ -316,7 +317,7 @@ You can also test using [traction](https://github.com/bcgov/traction).
 Open a bash shell and startup the endorser services:
 
 ```bash
-git clone https://github.com/openwallet-foundation/acapy-endorser-service.git
+git clone https://github.com/digital-credential-frameworks/acapy-endorser-service.git
 cd acapy-endorser-service/docker
 ./manage build
 # note we start with a "known" endorser DID
@@ -352,7 +353,7 @@ Traction integration tests create new tenants for each test, so you can rebuild/
 
 # Credit
 
-The initial implementation of the Endorser Service was developed by the Government of British Columbia’s Digital Trust Team in Canada, and is based on [acapy](https://github.com/openwallet-foundation/acapy) and [traction](https://github.com/bcgov/traction).
+The initial implementation of the Endorser Service was developed by the Government of British Columbia’s Digital Trust Team in Canada, and is based on [acapy](https://github.com/digital-credential-frameworks/acapy) and [traction](https://github.com/bcgov/traction).
 
 # Contributing
 
@@ -368,7 +369,7 @@ To log bugs/issues/feature requests, please file an [issue](../../issues).
 
 ## Reporting security issues
 
-Please refer to the [OpenWallet Foundation Security Policy](SECURITY.md) for details.
+Please refer to the [Security Policy](SECURITY.md) for details.
 
 # License
 

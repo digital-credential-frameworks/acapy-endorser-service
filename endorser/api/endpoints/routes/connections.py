@@ -1,4 +1,4 @@
-"""API endpoints for managing connections in the Aries Endorser Service."""
+"""API endpoints for managing connections in the ACA-Py Endorser Service."""
 
 import logging
 from typing import Optional

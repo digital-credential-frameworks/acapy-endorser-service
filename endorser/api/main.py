@@ -1,4 +1,4 @@
-"""Main module for initializing and running the Aries Endorser Service.
+"""Main module for initializing and running the ACA-Py Endorser Service.
 
 This module sets up a FastAPI server to host the Endorser service. It configures
 logging, sets environment variables, and mounts the main application along with

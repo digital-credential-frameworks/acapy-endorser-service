@@ -1,4 +1,4 @@
-"""Module for handling endorsement transactions in the Aries Endorser Service.
+"""Module for handling endorsement transactions in the ACA-Py Endorser Service.
 
 This module includes enumerations for endorser role types, transaction
 states and types, and models for representing and converting

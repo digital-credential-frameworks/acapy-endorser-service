@@ -1,6 +1,6 @@
-"""Configuration management for the Aries Endorser Service.
+"""Configuration management for the ACA-Py Endorser Service.
 
-This module handles the configuration settings for the Aries Endorser
+This module handles the configuration settings for the ACA-Py Endorser
 Service, providing classes and methods to manage configurations from
 different sources, such as environment variables, databases, and
 wallets. It includes conversion functions to translate between model
