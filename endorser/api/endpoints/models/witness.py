@@ -1,4 +1,4 @@
-"""Module for handling webvh witnessing in the Aries Endorser Service."""
+"""Module for handling webvh witnessing in the ACA-Py Endorser Service."""
 
 import logging
 import json

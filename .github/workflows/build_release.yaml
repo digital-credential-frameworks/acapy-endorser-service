@@ -18,7 +18,7 @@ jobs:
   build_endorser:
     name: 'Build Endorser'
     runs-on: ubuntu-latest
-    if: github.repository_owner == 'openwallet-foundation'
+    if: github.repository_owner == 'digital-credential-frameworks'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -59,7 +59,7 @@ jobs:
   build_agent:
     name: 'Build Agent'
     runs-on: ubuntu-latest
-    if: github.repository_owner == 'openwallet-foundation'
+    if: github.repository_owner == 'digital-credential-frameworks'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

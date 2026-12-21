@@ -1,4 +1,4 @@
-"""This module defines configuration settings for the Aries Endorser Service.
+"""This module defines configuration settings for the ACA-Py Endorser Service.
 
 The module provides an enum for environment modes, functions to handle configuration
 values, and a global configuration class that supports both local and production
@@ -96,7 +96,7 @@ class GlobalConfig(BaseSettings):
         SQLALCHEMY_DATABASE_URI (str): SQLAlchemy database URI for async connections.
         SQLALCHEMY_DATABASE_ADMIN_URI (str): SQLAlchemy database URI for sync
                                              admin connections.
-        ACAPY_ADMIN_URL (str): Admin URL for the Aries Cloud Agent.
+        ACAPY_ADMIN_URL (str): Admin URL for the ACA-Py agent.
         ACAPY_ADMIN_URL_API_KEY (str): API key for ACAPY admin access.
         ACAPY_WALLET_AUTH_TOKEN (str | None): Authentication token for ACAPY wallet.
         ENDORSER_API_ADMIN_USER (str): Username for the endorser API admin.

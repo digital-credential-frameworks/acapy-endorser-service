@@ -1,7 +1,7 @@
 """Module for handling Aca-Py WebHook endpoints in the Endorser Agent.
 
 This module defines a FastAPI application and router to process
-incoming webhook events from an Aries Cloudagent (Aca-Py). It provides
+incoming webhook events from an ACA-Py agent. It provides
 endpoints for validating and processing webhook data based on various
 topics and state changes, and includes dependency injection for
 authentication and database session management. Handlers for different

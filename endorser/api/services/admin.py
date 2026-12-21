@@ -1,4 +1,4 @@
-"""Endorser configuration management module for Aries Endorser Service."""
+"""Endorser configuration management module for ACA-Py Endorser Service."""
 
 import logging
 
